@@ -77,7 +77,7 @@ El backend se levanta con Uvicorn y expone la API en el puerto 8000.
 Comando habitual:
 
 ```powershell
-python -m uvicorn api:app --app-dir "c:\Users\tomas\Downloads\APP\backend" --host 0.0.0.0 --port 8000
+python -m uvicorn api:app --app-dir "directorio del backend" --host 0.0.0.0 --port 8000
 ```
 
 ---
